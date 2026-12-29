@@ -1,0 +1,64 @@
+NetKit – Lizenz für private Testzwecke
+Version 1.0
+Copyright © wm87 und die jeweiligen Rechteinhaber
+Alle nicht ausdrücklich eingeräumten Rechte bleiben vorbehalten.
+
+1. Geltungsbereich
+
+Diese Lizenz gilt für die eigenen Bestandteile von NetKit, einschließlich
+Quellcode, ausführbarer Browser- und Serverfassungen, Dokumentation und
+öffentlicher Live-Demo. Rechte an Drittbestandteilen regelt Abschnitt 4.
+
+2. Erlaubte Nutzung
+
+Natürliche Personen dürfen NetKit ausschließlich in ihrer persönlichen
+Freizeit für eigene, private und nichtkommerzielle Tests verwenden.
+Hierfür wird ihnen ein einfaches, nicht übertragbares und nicht
+unterlizenzierbares Recht eingeräumt, die offizielle Demo auszuprobieren,
+NetKit herunterzuladen, den Quellcode zu lesen, lokal zu kopieren, zu
+kompilieren, in einer privaten Testumgebung auszuführen und dort für
+diese Tests anzupassen. Lokale Testberichte dürfen zu diesem Zweck
+erstellt werden. Urheberrechts- und Lizenzhinweise sind beizubehalten.
+
+3. Nicht erlaubte Nutzung
+
+Ohne vorherige ausdrückliche schriftliche Erlaubnis der jeweiligen
+Rechteinhaber sind alle anderen Nutzungen untersagt. Dies umfasst
+insbesondere
+
+  - jede unmittelbare oder mittelbare kommerzielle, gewerbliche,
+    berufliche oder geschäftliche Nutzung,
+  - Tests, Evaluierungen und sonstige Einsätze für Arbeitgeber, Kunden,
+    Unternehmen, Behörden, Vereine oder andere Organisationen, auch
+    unentgeltlich und ohne Gewinnerzielungsabsicht,
+  - jeden produktiven Einsatz, auch im privaten Bereich,
+  - den Verkauf, die Vermietung, die Unterlizenzierung und die Einbindung
+    in Produkte oder Dienstleistungen,
+  - das Bereitstellen als gehosteten Dienst sowie die Veröffentlichung,
+    Verbreitung oder Weitergabe von NetKit oder bearbeiteten Fassungen.
+
+Die technische Beschreibung von Serverbetrieb, Teamfunktionen und
+Deployment erweitert die erlaubten Nutzungszwecke nicht.
+
+4. Drittbestandteile, Plattformrechte und zwingendes Recht
+
+Bibliotheken, Schriftarten und andere Drittbestandteile unterliegen ihren
+jeweiligen Lizenzen. Diese Lizenz schränkt die daraus folgenden Rechte
+nicht ein. Die von GitHub für öffentliche Repositories vorgesehenen
+Plattformrechte, insbesondere das Ansehen und Forken innerhalb von
+GitHub, bleiben unberührt. Zwingende gesetzliche Rechte bleiben unberührt.
+
+5. Testcharakter
+
+NetKit wird für Tests ohne Zusage einer bestimmten Verfügbarkeit,
+Fehlerfreiheit oder Eignung bereitgestellt. Zwingende gesetzliche
+Haftungs- und Gewährleistungsregelungen bleiben unberührt.
+
+English summary (informational)
+
+NetKit is available exclusively to individuals for personal, private,
+non-commercial testing. No commercial, professional, organizational or
+production use is permitted, including unpaid evaluation for an employer
+or client. No redistribution or public hosting without prior express
+written permission. Third-party licenses, GitHub platform rights and
+mandatory statutory rights remain unaffected. The German terms above govern.
