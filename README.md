@@ -35,3 +35,7 @@ flowchart LR
 Der Browser lädt die Anwendung und legt statische Dateien für den Offlinebetrieb ab. Änderungen am Demobestand bleiben bis zum Neuladen im Arbeitsspeicher. Heruntergeladene Berichte verbleiben auf deinem Gerät. Verwende ausschließlich fiktive Daten.
 
 Dieses Repository enthält die veröffentlichte Browserfassung. Die Demo hat keinen Zugriff auf eine Teamdatenbank, ein Unternehmensverzeichnis oder ein Audit-Archiv.
+
+### Quellcode und automatische Veröffentlichung
+
+Der vollständige [Quellcode mit Systemarchitektur](https://github.com/wm87/netkit#systemarchitektur) und das [Betriebshandbuch](https://github.com/wm87/netkit/blob/main/docs/operations.md) sind öffentlich. Änderungen gehören in das Hauptprojekt [wm87/netkit](https://github.com/wm87/netkit). Nach einem Push auf `main` veröffentlicht [GitHub Actions](https://github.com/wm87/netkit/actions/workflows/check.yml) die geprüfte Browserfassung hier. Der [Versionsnachweis](https://wm87.github.io/netkit-demo/release.json) nennt den zugehörigen Quellcode-Commit.
