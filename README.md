@@ -1,5 +1,8 @@
 # NetKit · Live-Demo
 
+> [!IMPORTANT]
+> Nur für private, nichtkommerzielle Tests durch Privatpersonen. Keine berufliche, kommerzielle, organisatorische oder produktive Nutzung. [Vollständige Lizenz](LICENSE)
+
 ## [NetKit direkt im Browser ausprobieren ↗](https://wm87.github.io/netkit-demo/)
 
 [![NetKit mit IPv4-Rechner und grafischer Darstellung der Netz- und Hostbits](preview.png)](https://wm87.github.io/netkit-demo/)
